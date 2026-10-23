@@ -21,7 +21,7 @@
     "links": {
       "image": "https://raw.githubusercontent.com/RhombusVoid/LegacyRim/refs/heads/main/LegacyRim%20-%20Logo%2016x9.jpg",
       "readme": "https://github.com/RhombusVoid/LegacyRim/blob/main/README.md",
-      "download": "https://authored-files.wabbajack.org/LegacyRim.wabbajack_7b68331a-1839-4230-80ea-0b9d37b46ac9",
+      "download": "https://authored-files.wabbajack.org/LegacyRim.wabbajack_242ebbc8-1f4a-48a7-bb0d-0632f2cc644a",
       "machineURL": "LegacyRim",
       "discordURL": "",
       "websiteURL": "",
@@ -33,17 +33,17 @@
       }
     },
     "download_metadata": {
-      "Hash": "E2T++o4HDMw=",
-      "Size": 25589551,
-      "NumberOfArchives": 249,
-      "SizeOfArchives": 14141524449,
-      "NumberOfInstalledFiles": 15675,
-      "SizeOfInstalledFiles": 22541481317,
-      "TotalSize": 36683005766
+      "Hash": "h9jNPrXeF7g=",
+      "Size": 30685508,
+      "NumberOfArchives": 247,
+      "SizeOfArchives": 14377523137,
+      "NumberOfInstalledFiles": 16075,
+      "SizeOfInstalledFiles": 22775509046,
+      "TotalSize": 37153032183
     },
-    "version": "0.5.0.5",
+    "version": "0.5.0.6",
     "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2026-10-02T17:27:51.2125103Z",
+    "dateUpdated": "2026-10-23T00:25:06.905581Z",
     "repositoryName": ""
   }
 ]
