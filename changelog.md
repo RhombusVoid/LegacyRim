@@ -17,6 +17,6 @@ _0.5.0.6_
 
 _0.5.0.7_  
 -This is mostly merging GAR and SoS, aptly titled Sons of GAR. Now the museum Guards Armor Replacer Displays use a blend of GAR and SoS 2.0. The armors that you put on the displays should match the displays. Both GAR and SoS originally used the same models with only minor differences between the Light and Heavy armor sets. Also each Mod used the same gloves and boots for each set. Now it's designed that the Light sets will have one appearance and the Heavy sets the appearance from the other mod. Also each set has mostly different heavy and light gloves and boots. This is still slight WIP. I've only checked things like 3 or 4 times and usually need to check a dozen to get everything I missed.  
--a patch for MAS and its flooded town.
--added ESO Skyshards. Unfortunately this can not be auto downloaded with Wabbajack so it needs to be downloaded separately at https://www.afkmods.com/index.php?/files/file/1939-eso-skyshards/ a slight nuisance. If for whatever reason someone doesn't want to download it, the DBM_ and TCC esps can be disabled without it causing any issues.
+-a patch for MAS and its flooded town.  
+-added ESO Skyshards. Unfortunately this can not be auto downloaded with Wabbajack so it needs to be downloaded separately at https://www.afkmods.com/index.php?/files/file/1939-eso-skyshards/ a slight nuisance. If for whatever reason someone doesn't want to download it, the DBM_ and TCC esps can be disabled without it causing any issues.  
 -maybe there was other things, but I keep terrible notes (as in almost none)
