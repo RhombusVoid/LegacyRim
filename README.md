@@ -14,7 +14,8 @@ __Requirements__
 >4 Play using one of the LegacyRim Profiles which use the same settings as their LoreRim counterparts
 >5 Optional An additional optional mod needs to be acquired Separately. ESO Skyshards is a free Creation available through the Creations menu, or it can be downloaded from https://www.afkmods.com/index.php?/files/file/1939-eso-skyshards/.  
 >> If you acquire this through the creations menu you need to find it in the \[Steam Skyrim Install Location\]\\Data and copy it to the "\[NoDelete\] \{LegacyRim Optional\} ESO Skyshards" Mod folder in MO2 and enable that mod.
->> If you acquire this from AFKmods you will get the full experience. Install this through the LoreRim MO2 "\[NoDelete\] \{LegacyRim Optional\} ESO Skyshards" Mod folder in MO2 and enable that mod and the Skyshards Expansions ModJust make sure the esp and it's related esps load before Flat Map World Framework.  
+>> If you acquire this from AFKmods you will get the full experience. Install this through the LoreRim MO2 "\[NoDelete\] \{LegacyRim Optional\} ESO Skyshards" Mod folder in MO2 and enable that mod and the Skyshards Expansions ModJust make sure the esp and it's related esps load before Flat Map World Framework.
+
 >N.B. The plugin order should be fine directly after install, but if you did something slightly off you can use the MO2 plugin "plugin ruler" found in the "Tools" menu "Tool Plugins". This will fix a messed up load order often. It is important to note that changing the order of plugins in almost any way can break saves over time. If you add, remove, or move the location of an esp you should start a new save.
 
 It's also possible to use some of the Optional or Miscellaneous Files can be used in a not full LoreRim install with LotD to reduce the number of patches for that. It's not recommended for unexperienced modders  
