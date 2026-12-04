@@ -25,7 +25,11 @@
       "machineURL": "LegacyRim",
       "discordURL": "",
       "websiteURL": "",
-@@ -33,17 +33,17 @@
+      "nexusCollection": {
+        "collectionId": "503507",
+        "slug": "dje1vy",
+        "domainName": "skyrimspecialedition",
+        "lastRevisionNumber": 5
       }
     },
     "download_metadata": {
