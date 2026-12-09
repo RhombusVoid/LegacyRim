@@ -2,9 +2,9 @@
 _0.5.0.8_ peliminary  
 -ESLified all of the "Loreqtificated" files.  
 -Sons of GAR was pretty messed up when I actually checked everything in game. There were a lot that didn't have the proper reqtificitated armor rating passed on to the later patches so corrected,   
--ESO Skyshards Moved to optional section.
--Some of the "Loreqtificated" files didn't even have anything to Reqtificate so removed those.
--Noticed the Reqtificator lite synthesis patcher did not add some keywords so going with a different approach of rebuilding the "Loreqtificated" files of running each mod through the reqtificator with only the bare minimum mods enabled. This creates a lot of extra pointless records in each RFTI. So I'm working on a script for running those RFTI through synthesis patcher to filter out the unnecessary records.
+-ESO Skyshards Moved to optional section.  
+-Some of the "Loreqtificated" files didn't even have anything to Reqtificate so removed those.  
+-Noticed the Reqtificator lite synthesis patcher did not add some keywords so going with a different approach of rebuilding the "Loreqtificated" files of running each mod through the reqtificator with only the bare minimum mods enabled. This creates a lot of extra pointless records in each RFTI. So I'm working on a script for running those RFTI through synthesis patcher to filter out the unnecessary records.  
 _0.5.0.7_  
 -This is mostly merging GAR and SoS, aptly titled Sons of GAR. Now the museum Guards Armor Replacer Displays use a blend of GAR and SoS 2.0. The armors that you put on the displays should match the displays. Both GAR and SoS originally used the same models with only minor differences between the Light and Heavy armor sets. Also each Mod used the same gloves and boots for each set. Now it's designed that the Light sets will have one appearance and the Heavy sets the appearance from the other mod. Also each set has mostly different heavy and light gloves and boots. This is still slight WIP. I've only checked things like 3 or 4 times and usually need to check a dozen to get everything I missed.  
 -a patch for MAS and its flooded town.  
